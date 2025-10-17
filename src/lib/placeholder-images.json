@@ -1,3 +1,10 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "desktop-background",
+      "description": "A scenic landscape to be used as a desktop background.",
+      "imageUrl": "https://picsum.photos/seed/1/1920/1080",
+      "imageHint": "nature landscape"
+    }
+  ]
 }
